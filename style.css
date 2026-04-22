@@ -1,0 +1,1490 @@
+@charset "UTF-8";
+
+* {
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+}
+
+/* ============================= DESKTOP ================================== */
+
+body {
+    background-color: #f4fcfc;
+    margin-left: 21%;
+    margin-right: 21%;
+}
+
+header {
+    background-color: white;
+    display: flex;
+    flex-flow: row wrap;
+    justify-content: center;
+    padding-left: 10%;
+    padding-right: 10%;
+    border-end-start-radius: 4%;
+    border-end-end-radius: 4%;
+}
+
+.menu {
+    width: 50%;
+    display: flex;
+    flex-flow: row wrap;
+    justify-content: space-evenly;
+    align-items: center;
+    padding-bottom: 5%;
+    padding-top: 1.5%;
+    font-family: 'Geist', sans-serif;
+    color: #485054ec;
+    font-size: 10px;
+}
+
+nav {
+    display: none;
+}
+
+#escrita_menu {
+    display: flex;
+}
+
+h1 {
+    font-family: 'Geist', sans-serif;
+    color: #14141cdc;
+    flex-flow: row wrap;
+    font-size: 250%;
+    padding-top: 1%;
+    padding-left: 2%;
+    justify-content: center;
+    width: 59%;
+    display: flex;
+}
+
+.icone {
+    width: 50%;
+    height: 6vh;
+    padding-left: 0.5%;
+}
+
+.direcionar {
+    background-color: #0cc4fc;
+    padding-left: 3.5%;
+    padding-right: 3.5%;
+    padding-bottom: 1.5%;
+    padding-top: 1.5%;
+    border-radius: 50px;
+    color: white;
+    display: flex;
+}
+
+span {
+    align-content: center;
+}
+
+.letra_menor {
+    font-family: 'Geist', sans-serif;
+    font-size: 10px;
+    color: #485054;
+    display: flex;
+    flex-flow: row wrap;
+    width: 100%;
+    height: 20%;
+    padding-top: 2%;
+    padding-bottom: 7%;
+}
+
+.imagem_letra {
+    flex-flow: row wrap;
+    display: flex;
+    width: 40%;
+    height: 50%;
+    padding-left: 1%;
+}
+
+.medicos {
+    background-image: url(imagens/medicos.png);
+    background-size: cover;
+    background-position: center;
+    width: 90%;
+    height: 22vw;
+    margin-top: 3%;
+    margin-bottom: 8%;
+}
+
+.subtitulo {
+    font-family: 'Geist', sans-serif;
+    color: #14141cdc;
+    display: flex;
+    flex-flow: row wrap;
+    align-content: center;
+    width: 100%;
+    font-size: 150%;
+}
+
+h2 {
+    padding-top: 1%;
+    padding-bottom: 5%;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+}
+
+a {
+    text-decoration: none;
+}
+
+#externa {
+    background-color: #f4fcfc;
+    margin-left: 7%;
+    margin-right: 7%;
+}
+
+.quadrado_1 {
+    display: flex;
+    flex-flow: row wrap;
+    background-color: white;
+    width: 45%;
+    height: 14vw;
+    border-radius: 5%;
+    margin-bottom: 3%;
+}
+
+.quadrado_2 {
+    display: flex;
+    flex-flow: row wrap;
+    background-color: white;
+    width: 45%;
+    height: 14vw;
+    border-radius: 5%;
+}
+
+.quadrado_3 {
+    display: flex;
+    flex-flow: row wrap;
+    background-color: #0cc4fc;
+    width: 45%;
+    height: 14vw;
+    border-radius: 5%;
+    margin-bottom: 3%;
+}
+
+.dentistry {
+    font-family: 'Geist', sans-serif;
+    color: white;
+}
+
+.letra_menor_dentistry {
+    font-family: 'Geist', sans-serif;
+    font-size: 10px;
+    color: white;
+    display: flex;
+    flex-flow: row wrap;
+    width: 100%;
+    height: 20%;
+    padding-top: 2%;
+    padding-bottom: 7%;
+}
+
+.direcionar_quadrado_dentistry {
+    display: flex;
+    width: 40%;
+    flex-flow: row wrap;
+    font-family: 'Geist', sans-serif;
+    background-color: #0cc4fc;
+    padding-left: 3.5%;
+    padding-right: 3.5%;
+    padding-bottom: 1.5%;
+    padding-top: 1.5%;
+    border: 2px solid white;
+    border-radius: 50px;
+    color: white;
+}
+
+h3 {
+    font-family: 'Geist', sans-serif;
+    color: #14141cdc;
+}
+
+.img_quadrado {
+    display: block;
+    padding-left: 4%;
+    padding-top: 4%;
+    width: 100%;
+}
+
+.letra_quadrado {
+    padding-left: 4%;
+    justify-content: space-evenly;
+}
+
+.direcionar_quadrado {
+    display: flex;
+    width: 40%;
+    flex-flow: row wrap;
+    font-family: 'Geist', sans-serif;
+    background-color: white;
+    padding-left: 3.5%;
+    padding-right: 3.5%;
+    padding-bottom: 1.5%;
+    padding-top: 1.5%;
+    border: 2px solid #0cc4fc;
+    border-radius: 50px;
+    color: #0cc4fc;
+}
+
+#direcionar_quadrado:hover {
+    background-color: #0cc4fc;
+}
+
+#direcionar_quadrado:hover .ler_mais{
+    color: white;
+}
+
+#direcionar_quadrado:hover .imagem_demais_tratamentos {
+    background-image: url(imagens/seta_branca.png);
+    background-repeat: no-repeat;
+    background-position: center;
+}
+
+
+#direcionar_quadrado_dentistry:hover {
+    background-color: white;
+}
+
+#direcionar_quadrado_dentistry:hover .ler_mais2 {
+    color: #0cc4fc;
+}
+
+#direcionar_quadrado_dentistry:hover .imagem_tratamentos {
+    background-image: url(imagens/seta-azul.png);
+    background-repeat: no-repeat;
+    background-position: center;
+}
+
+.ler_mais {
+    color: #0cc4fc;
+}
+
+.ler_mais2 {
+    color: white;
+}
+
+.imagem_tratamentos {
+    display: flex;
+    flex-flow: row wrap;
+    width: 20%;
+    height: 1vw;
+    background-image: url(imagens/seta_branca.png);
+    background-repeat: no-repeat;
+    background-position: center;
+}
+
+.imagem_demais_tratamentos {
+    display: flex;
+    flex-flow: row wrap;
+    width: 20%;
+    height: 1vw;
+    background-image: url(imagens/seta-azul.png);
+    background-repeat: no-repeat;
+    background-position: center;
+}
+
+.link_fixo {
+    color: white;
+}
+
+.quadrado_superior {
+    justify-content: space-evenly;
+    display: flex;
+    flex-flow: row nowrap;
+    height: 40%;
+}
+
+.fundo_direcionar {
+    background-color: #f4fcfc;
+    display: flex;
+    justify-content: center;
+    margin-top: 3%;
+    margin-bottom: 5%;
+}
+
+.direcionar_centro {
+    background-color: #0cc4fc;
+    padding-left: 3.5%;
+    padding-right: 3.5%;
+    padding-bottom: 1.5%;
+    padding-top: 1.5%;
+    border-radius: 50px;
+    font-family: 'Geist', sans-serif;
+    color: white;
+    display: flex;
+}
+
+#subtitulo_dentro_imagem {
+    background-color: white;
+    padding-top: 3%;
+    border-top-left-radius: 30px;
+    border-top-right-radius: 30px;
+}
+
+.imagem_medico_1 {
+    background-image: url(imagens/medico_1.png);
+    background-size: cover;
+    background-position: center;
+    width: 30%;
+    height: 300px;
+    display: flex;
+    border-radius: 15px;
+    justify-content: center;
+    align-items: center;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.055);
+}
+
+#imagem_medico_1:hover {
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    transform: translateY(-10px);
+}
+
+.imagem_medico_2 {
+    background-image: url(imagens/medico_2.png);
+    background-size: cover;
+    background-position: center;
+    width: 30%;
+    height: 300px;
+    display: flex;
+    border-radius: 15px;
+    justify-content: center;
+    align-items: center;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.055);
+}
+
+#imagem_medico_2:hover {
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    transform: translateY(-10px);
+}
+
+.imagem_medico_3 {
+    background-image: url(imagens/medico_3.png);
+    background-size: cover;
+    background-position: center;
+    width: 30%;
+    height: 300px;
+    display: flex;
+    border-radius: 15px;
+    justify-content: center;
+    align-items: center;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.055);
+}
+
+#imagem_medico_3:hover {
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    transform: translateY(-10px);
+}
+
+.carousel-container {
+    display: none;
+}
+
+#fundo_imagem_medicos {
+    background-color: white;
+    display: flex;
+    justify-content: space-evenly;
+}
+
+.escrita_medico {
+    margin-top: 200px;
+    background-color: rgba(255, 255, 255, 0.2);
+    backdrop-filter: blur(10px);
+    border-radius: 15px;
+    border: 18px solid rgba(255, 255, 255, 0.2);
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+.letra_menor_medico {
+    background-color: rgba(255, 255, 255, 0.2);
+    font-family: 'Geist', sans-serif;
+    font-size: 10px;
+    color: #485054;
+    display: flex;
+    justify-content: space-evenly;
+}
+
+.letra_medico {
+    font-family: 'Geist', sans-serif;
+    background-color: rgba(255, 255, 255, 0.2);
+}
+
+#escrita_fundo {
+    padding-top: 150px;
+    background-color: white;
+    display: flex;
+    justify-content: space-evenly;
+}
+
+.subtitulo_quadro {
+    font-family: 'Geist', sans-serif;
+    font-size: 150%;
+    color: #14141cdc;
+    width: 30%;
+}
+
+.letra_menor_quadro {
+    width: 36%;
+    font-family: 'Geist', sans-serif;
+    font-size: 10px;
+    color: #485054;
+    align-content: center;
+}
+
+.moca_com_raiox {
+    background-image: url(imagens/moca_com_raiox.png);
+    background-size: cover;
+    background-position: center;
+    width: 45%;
+    height: 300px;
+    border-radius: 15px;
+}
+
+.imagem_quadrado {
+    background-color: white;
+    padding-left: 7%;
+    padding-right: 7%;
+    padding-bottom: 7%;
+    display: flex;
+}
+
+.externa_2 {
+    display: flex;
+    justify-content: space-evenly;
+    width: 50%;
+}
+
+.quadrado_superior_pequeno {
+    background-color: white;
+    display: flex;
+    flex-flow: row wrap;
+    align-content: space-between;
+    width: 40%;
+}
+
+.quadrado_pequeno_1 {
+    background-color: #f4fcfc;
+    padding-left: 8%;
+    padding-top: 8%;
+    display: flex;
+    flex-flow: row wrap;
+    align-content: space-between;
+    width: 100%;
+    height: 130px;
+    border-radius: 10px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.055);
+}
+
+.quadrado_pequeno_2 {
+    background-color: #f4fcfc;
+    padding-left: 8%;
+    padding-top: 8%;
+    display: flex;
+    flex-flow: row wrap;
+    align-content: space-between;
+    width: 100%;
+    height: 130px;
+    border-radius: 10px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.055);
+}
+
+.fonte_fraca {
+    font-family: 'Geist', sans-serif;
+    color: #485054;
+    font-size: 13px;
+    width: 100%;
+    height: 30px;
+    
+}
+
+.fonte_forte {
+    font-family: 'Geist', sans-serif;
+    color: #14141cdc;
+    font-size: 30px;
+    width: 100%;
+    height: 50px;
+}
+
+.subtitulo_2 {
+    background-color: #f4fcfc;
+    font-family: 'Geist', sans-serif;
+    color: #14141cdc;
+    display: flex;
+    flex-flow: row wrap;
+    align-content: center;
+    width: 100%;
+    font-size: 150%;
+    margin-top: 7%;
+    border-top-left-radius: 10px;
+    border-top-right-radius: 10px;
+}
+
+#externa_todos_retangulos {
+    display: flex;
+    flex-flow: column wrap;
+    justify-content: space-evenly;
+    height: 27vw;
+}
+
+.externa_retangulo {
+    display: flex;
+    justify-content: center;
+}
+
+.retangulo {
+    background-color: white;
+    width: 80%;
+    height: 85px;
+    display: flex;
+    border-radius: 10px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.055);
+}
+
+#retangulo:hover {
+    background-color: #0cc4fc;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    transform: translateY(-10px);
+}
+
+#retangulo:hover .titulo_retangulo {
+    color: white;
+}
+
+#retangulo:hover .escrita_retangulo {
+    color: white;
+}
+
+#retangulo:hover .botao_retangulo {
+    background-color: #24ccfc;
+    color: white;
+}
+
+#retangulo:hover .seta_preta_espaco {
+    background-image: url(imagens/seta_branca.png);
+    background-repeat: no-repeat;
+    background-position: center;  
+    width: 10%;
+    height: 3vw;
+}
+
+.seta_preta_espaco_celular {
+    display: none;
+}
+
+.titulo_retangulo {
+    font-family: 'Geist', sans-serif;
+    font-size: 15px;
+    color: #14141cdc;
+    width: 80%;
+}
+
+.escrita_retangulo {
+    font-family: 'Geist', sans-serif;
+    font-size: 13px;
+    color: #485054;
+    width: 90%;
+    height: 30%;
+}
+
+.retangulo_pt1 {
+    width: 70%;
+    flex-flow: column wrap;
+    display: flex;
+    justify-content: space-around;
+    height: 100%;
+}
+
+.retangulo_pt1_escrita {
+    display: flex;
+    flex-flow: column wrap;
+    align-content: center;
+    justify-content: space-between;
+    width: 90%;
+    text-align: left;
+}
+
+.retangulo_pt2 {
+    width: 30%;
+    display: flex;
+    flex-flow: row wrap;
+    align-content: center;
+}
+
+.botao_retangulo {
+    text-decoration: none;
+    color: #485054;
+    background-color: #f4fcfc;
+    font-family: 'Geist', sans-serif;
+    font-size: 13px;
+    padding: 15px;
+    border-radius: 20px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.055);
+}
+
+.botao_retangulo_decoracao {
+    width: 90%;
+    display: flex;
+    justify-content: space-between;
+}
+
+.seta_preta_espaco {
+    background-image: url(imagens/seta_preta.png);
+    background-repeat: no-repeat;
+    background-position: center;  
+    width: 10%;
+    height: 3vw;
+}
+
+.seta_preta_imagem {
+    height: 15px;
+}
+
+#subtitulo_dentro_imagem_final {
+    background-color: white;
+    padding-top: 3%;
+}
+
+.externa_quadrados_patrocinadores {
+    background-color: white;
+    display: flex;
+    flex-flow: row wrap;
+    width: 100%;
+    height: 19vw;
+}
+
+.externa_carrossel {
+    display: none;
+}
+
+.externa_patrocinadores {
+    background-color: white;
+    width: 100%;
+}
+
+.patrocinadores_superior {
+    display: flex;
+    justify-content: space-evenly;
+}
+
+.fundo_final {
+    background-color: #0cc4fc;
+    border-top-left-radius: 30px;
+    border-top-right-radius: 30px;
+    height: 22vw;
+}
+
+.espaco_final_escrita {
+    display: flex;
+    justify-content: space-around;
+    height:17vw;
+}
+
+h6 {
+    font-family: 'Geist', sans-serif;
+    font-size: 15px;
+    color: white;
+}
+
+.interacao_email {
+    background-color: #24ccfc;
+    display: flex;
+    flex-flow: row wrap;
+    justify-content: space-evenly;
+    align-content: center;
+    border: 2px #4fd6fc solid;
+    border-radius: 10px;
+}
+
+.escrita_email {
+    display: flex;
+    flex-flow: row wrap;
+    align-content: center;
+    width: 70%;
+    height: 2vw;
+}
+
+.email {
+    font-family: 'Geist', sans-serif; 
+    font-size: 11px;
+    text-decoration: none;
+    color: white;
+    height: 1vw;
+}
+
+.imagem_email {
+    display: flex;
+    flex-flow: row wrap;
+    align-content: center;
+}
+
+.escrita_final_maior {
+    width: 90%;
+    display: flex;
+    flex-flow: row wrap;
+    align-content: center;
+    justify-content: space-evenly;
+}
+
+.final_pt1 {
+    width: 25%;
+    height: 13vw;
+    display: flex;
+    flex-flow: column wrap;
+    justify-content: space-evenly;
+}
+
+.final_pt2 {
+    width: 15%;
+    height: 13vw;
+    display: flex;
+    flex-flow: column wrap;
+    justify-content: space-evenly;
+}
+
+.final_pt3 {
+    width: 20%;
+    height: 13vw;
+    display: flex;
+    flex-flow: column wrap;
+    justify-content: space-evenly;
+}
+
+.externa_topicos_finais {
+    width: 75%;
+    display: flex;
+    flex-flow: row wrap;
+    justify-content: space-evenly;
+}
+
+.topico_final {
+    color: #f4fcfc;
+    font-family: 'Geist', sans-serif;  
+    font-size: 11px;
+    display: flex;
+    background-color: #0cc4fc;
+}
+
+.topico_final_input {
+    color: white;
+    font-family: 'Geist', sans-serif;  
+    font-size: 11px;
+    display: flex;
+    background-color: #24ccfc;
+    border: none;
+    outline: none;
+}
+
+input::placeholder {
+    color: white;
+}
+
+.icone_final {
+    display: flex;
+    align-content: flex-end;
+    width: 20px;
+    height: 20px;
+}
+
+.espaco_header_final {
+    display: flex;
+    flex-flow: row wrap;
+    justify-content: center;
+}
+
+.header_final {
+    display: flex;
+    width: 90%;
+    background-color: white;
+    border-radius: 10px;
+    justify-content: space-around;
+}
+
+.imagem_header_final {
+    width: 30%;
+    height: 3vw;
+}
+
+.registrado {
+    width: 30%;
+    font-family: 'Geist', sans-serif;  
+    font-size: 11px;
+    display: flex;
+    flex-flow: row wrap;
+    align-content: center;
+}
+
+.icones_marcas {
+    display: flex;
+    flex-flow: row wrap;
+    align-content: center;
+    justify-content: flex-end;
+}
+
+.direcionar_2 {
+    color: white;
+    font-family: 'Geist', sans-serif;
+}
+
+.quadrado_patrocinadores_allergan {
+    width: 20%;
+    height: 6vw;
+    display: flex;
+    flex-flow: row wrap;
+    justify-content: center;
+    align-content: center;
+    border-radius: 10px;
+    background-color: #f4fcfc;
+    background-image: url(imagens/Allergan_Logo.png);
+    background-repeat: no-repeat;
+    background-position: center;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.055);
+}
+
+#quadrado_patrocinadores_allergan:hover {
+    background-color: #0cc4fc;
+    background-repeat: no-repeat;
+    background-position: center;
+    background-image: url(imagens/Allergan_Logo_branca.png);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    transform: translateY(-10px);
+}
+
+.quadrado_patrocinadores_cvs {
+    width: 20%;
+    height: 6vw;
+    display: flex;
+    flex-flow: row wrap;
+    justify-content: center;
+    align-content: center;
+    border-radius: 10px;
+    background-color: #f4fcfc;
+    background-image: url(imagens/CVSHealth_logo-removebg-preview.png);
+    background-repeat: no-repeat;
+    background-position: center;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.055);
+}
+
+#quadrado_patrocinadores_cvs:hover {
+    background-color: #0cc4fc;
+    background-repeat: no-repeat;
+    background-position: center;
+    background-image: url(imagens/CVSHealth_logo_branca-removebg-preview.png);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    transform: translateY(-10px);
+}
+
+.quadrado_patrocinadores_horizon {
+    width: 20%;
+    height: 6vw;
+    display: flex;
+    flex-flow: row wrap;
+    justify-content: center;
+    align-content: center;
+    border-radius: 10px;
+    background-color: #f4fcfc;
+    background-image: url(imagens/Horizon_logo.svg.png);
+    background-repeat: no-repeat;
+    background-position: center;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.055);
+}
+
+#quadrado_patrocinadores_horizon:hover {
+    background-color: #0cc4fc;
+    background-repeat: no-repeat;
+    background-position: center;
+    background-image: url(imagens/Horizon_logo_branca.svg.png);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    transform: translateY(-10px);
+}
+
+.quadrado_patrocinadores_syngenta {
+    width: 20%;
+    height: 6vw;
+    display: flex;
+    flex-flow: row wrap;
+    justify-content: center;
+    align-content: center;
+    border-radius: 10px;
+    background-color: #f4fcfc;
+    background-image: url(imagens/Syngenta-Logo.png);
+    background-repeat: no-repeat;
+    background-position: center;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.055);
+}
+
+#quadrado_patrocinadores_syngenta:hover {
+    background-color: #0cc4fc;
+    background-repeat: no-repeat;
+    background-position: center;
+    background-image: url(imagens/Syngenta-Logo_branca.png);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    transform: translateY(-10px);
+}
+
+.quadrado_patrocinadores_novartis {
+    width: 20%;
+    height: 6vw;
+    display: flex;
+    flex-flow: row wrap;
+    justify-content: center;
+    align-content: center;
+    border-radius: 10px;
+    background-color: #f4fcfc;
+    background-image: url(imagens/Novartis_logo.png.webp);
+    background-repeat: no-repeat;
+    background-position: center;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.055);
+}
+
+#quadrado_patrocinadores_novartis:hover {
+    background-color: #0cc4fc;
+    background-repeat: no-repeat;
+    background-position: center;
+    background-image: url(imagens/Novartis_logo_branca.png.webp);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    transform: translateY(-10px);
+}
+
+.quadrado_patrocinadores_elekta {
+    width: 20%;
+    height: 6vw;
+    display: flex;
+    flex-flow: row wrap;
+    justify-content: center;
+    align-content: center;
+    border-radius: 10px;
+    background-color: #f4fcfc;
+    background-image: url(imagens/elekta_-logo-png-svg.png);
+    background-repeat: no-repeat;
+    background-position: center;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.055);
+}
+
+#quadrado_patrocinadores_elekta:hover {
+    background-color: #0cc4fc;
+    background-repeat: no-repeat;
+    background-position: center;
+    background-image: url(imagens/elekta_-logo_branca-png-svg.png);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    transform: translateY(-10px);
+}
+
+.quadrado_patrocinadores_shire {
+    width: 20%;
+    height: 6vw;
+    display: flex;
+    flex-flow: row wrap;
+    justify-content: center;
+    align-content: center;
+    border-radius: 10px;
+    background-color: #f4fcfc;
+    background-image: url(imagens/Shire_logo.svg);
+    background-repeat: no-repeat;
+    background-position: center;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.055);
+}
+
+#quadrado_patrocinadores_shire:hover {
+    background-color: #0cc4fc;
+    background-repeat: no-repeat;
+    background-position: center;
+    background-image: url(imagens/Shire_logo_branca.svg);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    transform: translateY(-10px);
+}
+
+.quadrado_patrocinadores_eurofins {
+    width: 20%;
+    height: 6vw;
+    display: flex;
+    flex-flow: row wrap;
+    justify-content: center;
+    align-content: center;
+    border-radius: 10px;
+    background-color: #f4fcfc;
+    background-image: url(imagens/eurofins_logo.png);
+    background-repeat: no-repeat;
+    background-position: center;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.055);
+}
+
+#quadrado_patrocinadores_eurofins:hover {
+    background-color: #0cc4fc;
+    background-repeat: no-repeat;
+    background-position: center;
+    background-image: url(imagens/eurofins_logo_branca.png);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    transform: translateY(-10px);
+}
+
+
+#topico_final:hover {
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    transform: translateY(-5px);
+}
+
+/* ============================= CELULAR ================================== */
+
+@media screen and (max-width: 768px) { 
+    
+    body {
+        margin-left: 0%;
+        margin-right: 0%;
+    }
+
+    header {
+        justify-content: flex-start;
+        padding: 0%;
+    }
+
+    nav {
+        width: 100%;
+        display: block;
+        background-color: white;
+    }
+
+    nav ul {
+        list-style: none;
+        display: flex;
+        justify-content: flex-end;
+        align-items: center;
+    }
+
+    nav li {
+        height: 50px;
+    }
+
+    nav a {
+        height: 100%;
+        padding: 0 30px;
+        text-decoration: none;
+        display: flex;
+        align-items: center;
+        color: black;
+    }
+
+    nav li:first-child {
+        margin-right: auto;
+    }
+
+    nav li a {
+        font-family: 'Geist', sans-serif;
+    }
+
+    .menu_hamburguer {
+        position: fixed;
+        top: 0;
+        right: 0;
+        height: 40vh;
+        width: 180px;
+        z-index: 999;
+        background-color: #f4fcfc;
+        backdrop-filter: blur(10px);
+        box-shadow: -10px 0 10px rgba(0, 0, 0, 0.1);
+        display: none;
+        flex-direction: column;
+        align-items: flex-start;
+        justify-content: flex-start;
+        border-radius: 10px;
+    }
+
+    .menu_hamburguer li {
+        width: 100%;
+    }
+
+    .menu_hamburguer a {
+        width: 100%;
+    }
+
+    .menu {
+        display: none;
+    }
+
+    #medicos_estrelas {
+        display: none;
+    }
+
+    .icone {
+        display: none;
+    }
+
+    #escrita_menu {
+        flex-flow: column;
+        justify-content: center;
+    } 
+
+    #titulo_menu {
+        display: flex;
+        width: 100%;
+        flex-flow: row wrap;
+        justify-content: center;
+    }
+
+    #titulo_menu > h1 {
+        width: 90%;
+    }
+
+    .imagem_letra {
+        width: 100%;
+        padding: 0%;
+        flex-flow: row wrap;
+        justify-content: center;
+    }
+
+    h1 {
+        font-size: 17px;
+    }
+
+    .letra_menor {
+        width: 90%;
+        height: 100%;
+        padding: 0%;
+        font-size: 13px;
+    }
+
+    .medicos {
+        margin-top: 20px;
+        width: 100%;
+        height: 27vh;
+    }
+
+    h2 {
+        font-size: 17px;
+    }
+
+    #externa {
+        display: flex;
+        flex-flow: column wrap;
+        justify-content: space-between;
+        margin: 0%;
+        height: 30vh;
+    }
+
+    .quadrado_superior{
+        height: 14vh;
+    }
+
+    .quadrado_1 {
+        height: 14vh;
+        display: flex;
+        flex-flow: column wrap;
+        align-content: center;
+        justify-content: space-evenly;
+        box-shadow: 0 4px 6px rgba(0, 0, 0, 0.055);
+    }
+
+    .quadrado_2 {
+        height: 14vh;
+        display: flex;
+        flex-flow: column wrap;
+        align-content: center;
+        justify-content: space-evenly;
+        box-shadow: 0 4px 6px rgba(0, 0, 0, 0.055);
+    }
+
+    .quadrado_3 {
+        height: 14vh;
+        display: flex;
+        flex-flow: column wrap;
+        align-content: center;
+        justify-content: space-evenly;
+        box-shadow: 0 4px 6px rgba(0, 0, 0, 0.055);
+    }
+
+    .img_quadrado {
+        padding: 0%;
+        display: flex;
+        flex-flow: row wrap;
+        align-content: center;
+        justify-content: center;
+    }
+
+    .letra_quadrado {
+        padding: 0%;
+        display: flex;
+        flex-flow: row wrap;
+        justify-content: center;
+    }
+
+    .letra_servicos > p {
+        display: none;
+    }
+
+    h3 {
+        font-size: 14px;
+    }
+
+    #direcionar_quadrado {
+        display: none;
+    }
+
+    #direcionar_quadrado_dentistry {
+        display: none;
+    }
+
+    #escrita_fundo {
+        padding: 6%;
+    }
+
+    .subtitulo_quadro {
+        width: 100%;
+    }
+
+    .letra_menor_quadro {
+        display: none;
+    }
+
+    .moca_com_raiox {
+        display: none;
+    }
+
+    .imagem_quadrado {
+        height: 35vh;
+        padding: 0%;
+        display: flex;
+        flex-flow: row wrap;
+        justify-content: center;
+        align-content: center;
+    }
+
+    .externa_2 {
+        background-color: white;
+        width: 100%;
+        height: 40vh;
+        display: flex;
+
+    }
+
+    .quadrado_superior_pequeno {
+        align-content: space-evenly;
+        align-content: normal;
+    }
+
+    #externa_todos_retangulos {
+        display: flex;
+        flex-flow: row wrap;
+        justify-content: space-evenly;
+        height: 50vh;
+    }
+
+    .externa_retangulo {
+        width: 100%;
+    }
+
+    .titulo_retangulo {
+        font-size: 12px;
+    }
+
+    .retangulo_pt1 {
+        width: 90%;
+    }
+
+    .retangulo_pt1_escrita {
+        width: 100%;
+        display: flex;
+        flex-flow: row wrap;
+        justify-content: space-evenly;
+    }
+
+    .retangulo_pt1_escrita > h5 {
+        width: 90%;
+    }
+
+    .retangulo_pt1_escrita > p {
+        font-size: 11px;
+    }
+
+    .botao_retangulo_decoracao {
+        display: none;
+    }
+
+    .retangulo_pt2 {
+        width: 10%;
+    }
+
+    .seta_preta_espaco_celular {
+        display: block;
+        background-image: url(imagens/seta_preta.png);
+        background-repeat: no-repeat;
+        background-position: center;  
+        width: 100%;
+        height: 80%; 
+    }
+
+    #retangulo:hover .seta_preta_espaco_celular {
+    background-image: url(imagens/seta_branca.png);
+    background-repeat: no-repeat;
+    background-position: center;  
+    width: 100%;
+    height: 80%;
+    }
+
+    #subtitulo_dentro_imagem_final {
+        display: none;
+    }
+
+    .externa_quadrados_patrocinadores {
+        display: none;
+    }
+
+    .externa_carrossel {
+        margin: 8px 0 8px 0;
+        width: 100%;
+        overflow: hidden;
+        display: block;
+    }
+
+    .carrossel_externa_itens {
+        display: flex;
+        width: max-content;
+        animation: scroll 15s linear infinite;
+        gap: 1em;
+    }
+
+    .carrossel_itens {
+        flex: 0 0 auto;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+    }
+
+    #fundo_imagem_medicos {
+        display: none;
+    }
+
+    #medico1 {
+        background-image: url(imagens/medico_1.png);
+        background-repeat: no-repeat;
+        background-position: center; 
+        background-size: contain;
+        width: 60%;
+        height: 40vh;
+    }
+
+    #medico2 {
+        background-image: url(imagens/medico_2.png);
+        background-repeat: no-repeat;
+        background-position:center; 
+        background-size: contain;
+        width: 60%;
+        height: 40vh;
+    }
+
+    #medico3 {
+        background-image: url(imagens/medico_3.png);
+        background-repeat: no-repeat;
+        background-position: center; 
+        background-size: contain;
+        width: 60%;
+        height: 40vh;
+    }
+
+    .carousel-container {
+        display:block;
+        background-color: white;
+        width: 100%;
+        overflow: hidden;
+        position: relative;
+    }
+
+    .carousel-track {
+        display: flex;
+        transition: transform 0.3s ease-out;
+        cursor: grab;
+        gap: 1em;
+    }
+
+    .carousel-slide {
+        min-width: 70%;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+
+    .fundo_final {
+        height: 35vh;
+    }
+
+    .espaco_final_escrita {
+        height: 28vh;
+    }
+
+    .final_pt1 {
+        height: 24vh;
+        width: 50%;
+    }
+
+    .final_pt2 > a {
+        display: none;
+    }
+
+    .final_pt3 > p {
+        display: none;
+    }
+
+    .topico_final {
+        height: 8vh;
+    }
+
+    .escrita_email {
+        height: 80%;
+    }
+
+    h6 {
+        font-size: 12px;
+    }
+
+    .final_pt1 > .topico_final {
+        font-size: 11px;
+    }
+
+    .externa_topicos_finais {
+        display: flex;
+        flex-flow: column wrap;
+        align-content: center;
+        width: 50%;
+    }
+
+    .externa_topicos_finais > .final_pt2 {
+        width: 50%;
+    }
+
+    .espaco_header_final {
+        height: 5vh;
+    }
+
+    .header_final {
+        display: flex;
+        justify-content: space-between;
+    }
+
+    div.imagem_header_final > img {
+        display: none;
+    }
+
+    .imagem_header_final {
+        width: 20%;
+        height: 4vh;
+        background-image: url(imagens/imagem_coracao_azul.png);
+        background-size: cover;
+        background-position: center;
+    }
+
+    .registrado {
+        width: 46%;
+        font-size: 10px;
+    }
+
+    @keyframes scroll {
+        0% {
+            transform: translateX(0);
+        }
+
+        100% {
+            transform: translateX(-50%);
+        }
+    }
+}

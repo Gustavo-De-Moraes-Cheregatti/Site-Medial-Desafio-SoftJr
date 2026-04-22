@@ -1,0 +1,412 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Trabalho SoftJr</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geist&display=swap">
+    <script defer src="javascript.js"></script>
+</head>
+<body>
+    <header>
+        <div class="icone">
+                <img src="imagens/imagem_coracao_azul.png" alt="imagem coração azul">
+        </div>
+        <nav>
+        <ul class="menu_hamburguer">
+            <li onclick=hideSidebar()><a href="#"><svg xmlns="http://www.w3.org/2000/svg" height="26px" viewBox="0 -960 960 960" width="26px" fill="#000000"><path d="m256-200-56-56 224-224-224-224 56-56 224 224 224-224 56 56-224 224 224 224-56 56-224-224-224 224Z"/></svg></a></li>
+            <li><a href="#escrita_fundo">About Us</a></li>
+            <li><a href="#externa">Our Services</a></li>
+            <li><a href="#fundo_imagem_medicos">Doctors</a></li>
+            <li><a href="#externa_todos_retangulos">Blog</a></li>
+            <li><a href="#">Contact Us</a></li>
+        </ul>
+        <ul>
+            <li><a href="#"><img src="imagens/imagem_coracao_azul.png" alt="coracao_azul"></a></li>
+            <li onclick=showsidebar()><a href="#">
+                <svg xmlns="http://www.w3.org/2000/svg" height="26px" viewBox="0 -960 960 960" width="26px" fill="#000000"><path d="M120-240v-80h720v80H120Zm0-200v-80h720v80H120Zm0-200v-80h720v80H120Z"/></svg></a>
+            </li>
+        </ul>
+    </nav>
+            <div class="menu">
+                <p>About Us</p>
+                <p>Our Services</p>
+                <p>Doctors</p>
+                <p>Blog</p>
+                    <div class="direcionar">
+                        <a class="link_fixo" href="#">Contact Us <img src="imagens/seta_branca_menor.png" alt="seta branca"></a>
+                    </div>
+            </div>
+                <div id="escrita_menu">
+                    <div id="titulo_menu">
+                        <h1>Exceptional Private Medical Care</h1>
+                    </div>
+                    <div class="imagem_letra">
+                         <p class="letra_menor" class="direita">We are dedicated to delivering comprehensive healthcare services to patients, ensuring a superior patient experience.</p>
+                         <div id="medicos_estrelas">
+                                <img  src="imagens/medicos_avaliacao.png" alt="médicos avaliados por estrelas">
+                            </div>
+                    </div>
+                </div>
+            <div class="medicos"></div>
+    </header>
+
+    <div class="subtitulo">
+        <h2>Treatment and Services</h2>
+    </div>
+
+    <div id="externa">
+        <div class="quadrado_superior">
+            <div class="quadrado_1">
+                <div class="img_quadrado">
+                    <img src="imagens/coracao.png" alt="coracao com sinais vitais">
+                </div>
+                <div class="letra_quadrado">
+                    <div>
+                        <h3>Cardiology</h3>
+                    </div>
+                    <div class="letra_servicos">
+                        <p class="letra_menor">The cardiologist will collaborate with patients to create a personalized Treatment plan that aligns with their lifestyles.</p>
+                    </div>
+                     <span id="direcionar_quadrado" class="direcionar_quadrado"><a href="#" class="ler_mais">Read More </a><div class="imagem_demais_tratamentos"></div></span>
+                </div>
+
+            </div>
+            <div class="quadrado_2">
+                <div class="img_quadrado">
+                    <img src="imagens/Cerebro_azul.png" alt="Cérebro azul">
+                </div>
+                <div class="letra_quadrado">
+                    <div>
+                        <h3>Neurology</h3>
+                    </div>
+                    <div class="letra_servicos">
+                        <p class="letra_menor">The neurologist will diagnoses and manages disorders of the brain and nervous system. Nervous controls everything you think.</p>
+                    </div>
+                    <span id="direcionar_quadrado" class="direcionar_quadrado"><a href="#" class="ler_mais">Read More </a><div class="imagem_demais_tratamentos"></div></span>
+                </div>
+            </div>
+        </div>
+
+        <div class="quadrado_superior">
+            <div class="quadrado_3">
+                <div class="img_quadrado">
+                    <img src="imagens/dente_fundo_azul.png" alt="Denet azul">
+                </div>
+                <div class="letra_quadrado">
+                    <div>
+                        <h3 class="dentistry">Dentistry</h3>
+                    </div>
+                    <div class="letra_servicos">
+                        <p class="letra_menor_dentistry">Our dental professionals offer innovtive and general dental care for beautiful smiles. We use the advanced.</p>
+                    </div>
+                    <span id="direcionar_quadrado_dentistry" class="direcionar_quadrado_dentistry"><a href="#" class="ler_mais2">Read More</a><div class="imagem_tratamentos"></div></span>
+                </div>
+
+            </div>
+
+            <div class="quadrado_2">
+                <div class="img_quadrado">
+                    <img src="imagens/pele.png" alt="Pele">
+                </div>
+                <div class="letra_quadrado">
+                    <div>
+                        <h3>Dermatology</h3>
+                    </div>
+                    <div class="letra_servicos">
+                        <p class="letra_menor">We offer consultations with highly experienced dermatologists who can diagnose skin conditions and prescribe the apropriate treatment.</p>
+                    </div>
+                     <span id="direcionar_quadrado" class="direcionar_quadrado"><a href="#" class="ler_mais">Read More </a><div class="imagem_demais_tratamentos"></div></span>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="fundo_direcionar">
+        <div class="direcionar_centro">
+            <a class="direcionar_2" href="#">View All Services  <img src="imagens/seta_branca.png" alt="seta branca"></a>
+        </div>
+    </div>
+
+    <div id="subtitulo_dentro_imagem" class="subtitulo">
+        <h2>Meet Our Doctors</h2>
+    </div>
+    <div class="carousel-container">
+        <div class="carousel-track">
+            <div id="medico1" class="carousel-slide">
+                <div class="escrita_medico">
+                 <p class="letra_medico">Dr. Ralph Edwards</p>
+                 <p class="letra_menor_medico">Dermatologist</p>
+                </div>
+            </div>
+            <div id="medico2" class="carousel-slide">
+                <div class="escrita_medico">
+                    <p class="letra_medico">Dr. Kristin Watson</p>
+                    <p class="letra_menor_medico">Gynecologist</p>
+                </div>
+            </div>
+            <div id="medico3" class="carousel-slide">
+                <div class="escrita_medico">
+                    <p class="letra_medico">Dr. Esther Howard</p>
+                    <p class="letra_menor_medico">neurologist</p>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div id="fundo_imagem_medicos">
+        <div id="imagem_medico_1" class="imagem_medico_1">
+            <div class="escrita_medico">
+                <p class="letra_medico">Dr. Ralph Edwards</p>
+                <p class="letra_menor_medico">Dermatologist</p>
+            </div>
+        </div>
+
+        <div id="imagem_medico_2" class="imagem_medico_2">
+            <div class="escrita_medico">
+                <p class="letra_medico">Dr. Kristin Watson</p>
+                <p class="letra_menor_medico">Gynecologist</p>
+            </div>
+        </div>
+
+        <div id="imagem_medico_3" class="imagem_medico_3">
+            <div class="escrita_medico">
+                <p class="letra_medico">Dr. Esther Howard</p>
+                <p class="letra_menor_medico">neurologist</p>
+            </div>
+        </div>
+    </div>
+    
+    <div id="escrita_fundo">
+        <div class="subtitulo_quadro">
+            <h2>What Makes Us Different?</h2>
+        </div>
+        <div class="letra_menor_quadro">
+            <p>Nothing is more important than your health. Our commitment is to offer medical care services that make it easier for you to prioritize and enhance your health and weliness.</p>
+        </div>
+    </div>
+
+    <div class="imagem_quadrado">
+        <div class="moca_com_raiox"></div>
+
+        <div class="externa_2">
+            <div class="quadrado_superior_pequeno">
+                <div class="quadrado_pequeno_1">
+                    <p class="fonte_forte">76+</p>
+                    <p class="fonte_fraca">Branches In Country</p>
+                </div>
+                <div class="quadrado_pequeno_2">
+                    <p class="fonte_forte">60K+</p>
+                    <p class="fonte_fraca">Satisfied Patients</p>
+                </div>
+            </div>
+            <div class="quadrado_superior_pequeno">
+                <div class="quadrado_pequeno_1">
+                    <p class="fonte_forte">12+</p>
+                    <p class="fonte_fraca">Years of Experience</p>
+                </div>
+                <div class="quadrado_pequeno_2">
+                    <p class="fonte_forte">5K+</p>
+                    <p class="fonte_fraca">Professional Doctors</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+        <div class="subtitulo_2">
+            <h2>Latest Medical News</h2>
+        </div>
+
+    <div id="externa_todos_retangulos">
+        <div class="externa_retangulo">
+            <div id="retangulo" class="retangulo">
+                <div class="retangulo_pt1">
+                    <div class="retangulo_pt1_escrita">
+                        <h5 class="titulo_retangulo">The Role of Artificial Inteligence in Modern Medicine</h5>
+                        <p class="escrita_retangulo">Richard Daly</p>
+                    </div>
+                </div>
+                <div class="retangulo_pt2">
+                    <div class="seta_preta_espaco_celular"></div>
+                    <div class="botao_retangulo_decoracao">
+                        <a class="botao_retangulo" href="#">January 18, 2025</a>
+                        <div class="seta_preta_espaco">
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="externa_retangulo">
+            <div id="retangulo" class="retangulo">
+                <div class="retangulo_pt1">
+                    <div class="retangulo_pt1_escrita">
+                        <h5 class="titulo_retangulo">The Role of Technology in Improving Patient Care</h5>
+                        <p class="escrita_retangulo">Lindsay Graham</p>
+                    </div>
+                </div>
+                <div class="retangulo_pt2">
+                    <div class="seta_preta_espaco_celular"></div>
+                    <div class="botao_retangulo_decoracao">
+                        <a class="botao_retangulo" href="#">December 27, 2024</a>
+                        <div class="seta_preta_espaco">
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="externa_retangulo">
+            <div id="retangulo" class="retangulo">
+                <div class="retangulo_pt1">
+                    <div class="retangulo_pt1_escrita">
+                        <h5 class="titulo_retangulo">The Impact of Medical Research on Healthier Futures</h5>
+                        <p class="escrita_retangulo">Katrina Hayes</p>
+                    </div>
+                </div>
+                <div class="retangulo_pt2">
+                    <div class="seta_preta_espaco_celular"></div>
+                    <div class="botao_retangulo_decoracao">
+                        <a class="botao_retangulo" href="#">December 16, 2024</a>
+                        <div class="seta_preta_espaco">
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="externa_retangulo">
+            <div id="retangulo" class="retangulo">
+                <div class="retangulo_pt1">
+                    <div class="retangulo_pt1_escrita">
+                        <h5 class="titulo_retangulo">How Telemedicine is Transforming Patient Care</h5>
+                        <p class="escrita_retangulo">Ellen Davidson</p>
+                    </div>
+                </div>
+                <div class="retangulo_pt2">
+                    <div class="seta_preta_espaco_celular"></div>
+                    <div class="botao_retangulo_decoracao">
+                        <a class="botao_retangulo" href="#">November 23, 2024</a>
+                        <div class="seta_preta_espaco">
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+     <div class="fundo_direcionar">
+        <div class="direcionar_centro">
+            <a class="direcionar_2" href="#">View All Posts  <img src="imagens/seta_branca.png" alt="seta branca"></a>
+        </div>
+    </div>
+
+     <div id="subtitulo_dentro_imagem_final" class="subtitulo">
+        <h2>Our Partners</h2>
+    </div>
+
+    <div class="externa_carrossel">
+        <div class="carrossel_externa_itens">
+            <div class="carrossel_itens"><img src="imagens/Allergan_Logo.png" alt="Allergan logo"></div>
+            <div class="carrossel_itens"><img src="imagens/CVSHealth_logo-removebg-preview.png" alt="CVS logo"></div>
+            <div class="carrossel_itens"><img src="imagens/Horizon_logo.svg.png" alt="Horizon logo"></div>
+            <div class="carrossel_itens"><img src="imagens/Syngenta-Logo.png" alt="Syngenta logo"></div>
+            <div class="carrossel_itens"><img src="imagens/Novartis_logo.png.webp" alt="Novartis logo"></div>
+            <div class="carrossel_itens"><img src="imagens/elekta_-logo-png-svg.png" alt="Elekta"></div>
+            <div class="carrossel_itens"><img src="imagens/Shire_logo.svg" alt="Shire logo"></div>
+            <div class="carrossel_itens"><img src="imagens/eurofins_logo.png" alt="Eurofins logo"></div>
+
+            <div class="carrossel_itens"><img src="imagens/Allergan_Logo.png" alt="Allergan logo"></div>
+            <div class="carrossel_itens"><img src="imagens/CVSHealth_logo-removebg-preview.png" alt="CVS logo"></div>
+            <div class="carrossel_itens"><img src="imagens/Horizon_logo.svg.png" alt="Horizon logo"></div>
+            <div class="carrossel_itens"><img src="imagens/Syngenta-Logo.png" alt="Syngenta logo"></div>
+            <div class="carrossel_itens"><img src="imagens/Novartis_logo.png.webp" alt="Novartis logo"></div>
+            <div class="carrossel_itens"><img src="imagens/elekta_-logo-png-svg.png" alt="Elekta"></div>
+            <div class="carrossel_itens"><img src="imagens/Shire_logo.svg" alt="Shire logo"></div>
+            <div class="carrossel_itens"><img src="imagens/eurofins_logo.png" alt="Eurofins logo"></div>
+        </div>
+    </div>
+
+    <div class="externa_quadrados_patrocinadores">
+        <div class="externa_patrocinadores">
+            <div class="patrocinadores_superior">
+                <div id="quadrado_patrocinadores_allergan" class="quadrado_patrocinadores_allergan">
+                </div>
+                <div id="quadrado_patrocinadores_cvs" class="quadrado_patrocinadores_cvs">
+                </div>
+                <div id="quadrado_patrocinadores_horizon" class="quadrado_patrocinadores_horizon">
+                </div>
+                <div id="quadrado_patrocinadores_syngenta" class="quadrado_patrocinadores_syngenta">
+                </div>
+            </div>
+        </div>
+        <div class="externa_patrocinadores">
+            <div class="patrocinadores_superior">
+                <div id="quadrado_patrocinadores_novartis" class="quadrado_patrocinadores_novartis">
+                </div>
+                <div id="quadrado_patrocinadores_elekta" class="quadrado_patrocinadores_elekta">
+                </div>
+                <div id="quadrado_patrocinadores_shire" class="quadrado_patrocinadores_shire">
+                </div>
+                <div id="quadrado_patrocinadores_eurofins" class="quadrado_patrocinadores_eurofins">
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="fundo_final">
+        <div class="espaco_final_escrita">
+            <div class="escrita_final_maior">
+                    <div class="final_pt1">
+                        <div>
+                            <h6>Subscribe Newsletter</h6>
+                        </div>
+                            <p class="topico_final">Join our mailing list for the latest news and events. We assure you that we will not send unnecessary emails.</p>
+                        <div class="interacao_email">
+                            <div class="escrita_email">
+                                <input type="text" class="topico_final_input" placeholder ="Enter your email">
+                            </div>
+                             <a class="imagem_email" href="#"><img src="imagens/seta_azul_fundo_branco.png" alt="seta azul com fundo branco"></a>
+                        </div>
+                    </div>
+                    <div class="externa_topicos_finais">
+                        <div class="final_pt2">
+                            <h6>Company</h6>
+                            <a id="topico_final" class="topico_final" href="#escrita_fundo">About Us</a>
+                            <a id="topico_final" class="topico_final" href="#externa">Our Services</a>
+                            <a id="topico_final" class="topico_final" href="#fundo_imagem_medicos">Doctors</a>
+                            <a id="topico_final" class="topico_final" href="#externa_todos_retangulos">Blog</a>
+                            <a id="topico_final" class="topico_final" href="#">Contact Us</a>
+                        </div>
+                        <div class="final_pt2">
+                            <h6>Our Services</h6>
+                            <a id="topico_final" class="topico_final" href="#externa">Cardiology</a>
+                            <a id="topico_final" class="topico_final" href="#externa">Neurology</a>
+                            <a id="topico_final" class="topico_final" href="#externa">Dentistry</a>
+                            <a id="topico_final" class="topico_final" href="#externa">Dermatology</a>
+                            <a id="topico_final" class="topico_final" href="#externa">Orthopedic</a>
+                        </div>
+                        <div class="final_pt3">
+                            <h6>Contact</h6>
+                            <p class="topico_final"><img class="icone_final" src="imagens/icone_telefone.png" alt="telefone">(907) 563-5366</p>
+                            <p class="topico_final"><img class="icone_final" src="imagens/icone_carta.png" alt="email">example@gmail.com</p>
+                            <p class="topico_final"><img class="icone_final" src="imagens/icone_localizacao.png" alt="localização">2908 Ferry Street,Culman, Alabama - 35055</p>
+                        </div>
+                    </div>
+            </div>
+        </div>
+
+        <div class="espaco_header_final">
+            <div class="header_final">
+                <div class="imagem_header_final">
+                    <img src="imagens/imagem_coracao_azul.png" alt="coração azul">
+                </div>
+                <div class="registrado">
+                    <p>&#174; 2025 Medial, All Rights Reserved.</p>
+                </div>
+                <div class="icones_marcas">
+                    <img src="imagens/apps.png" alt="icone facebook, twitter, instagram, linkedin">
+                </div>
+            </div>
+        </div>
+    </div> 
+    <script src="javascript.js"></script> 
+</body>
+</html>
